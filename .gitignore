@@ -1,0 +1,84 @@
+# =============== Unity 自動生成快取與暫存（絕對不要上傳） ===============
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset Store 工具與 JetBrains 外掛暫存
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Addressables 建置產物（若專案未啟用也不影響）
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treaming[Aa]ssets/aa.meta
+/[Aa]ssets/[Ss]treaming[Aa]ssets/aa/*
+
+# =============== IDE（Visual Studio / Rider / VS Code） ===============
+.vs/
+.idea/
+.vscode/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D 產生的除錯符號 meta
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# =============== 打包產物與系統雜檔 ===============
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.zip
+*.7z
+crashlytics-build.properties
+
+# Windows / macOS 系統檔
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============== 作品集專用：版權資源排除區（依實際路徑取消註解） ===============
+# 若有付費美術、商用音效或禁止公開散佈的第三方字型，取消以下註解並改成你的實際資料夾名稱：
+/Assets/ArtRes/
+
+# 新版 Visual Studio 方案檔
+*.slnx
+
+# 補擋 ArtRes 孤兒 meta
+/Assets/ArtRes.meta
+
+# 排除微軟系統商用字型（防版權與體積膨脹）
+*.ttc
+*.TTC
+
+# 排除 TextMesh Pro 官方範例（避免上百個教學檔污染倉庫）
+/Assets/TextMesh Pro/Examples & Extras/
+/Assets/TextMesh Pro/Examples & Extras.meta
+
+# （選用）如果 Assets/Document 裡是私人開發草稿不想公開，取消下面兩行註解：
+/Assets/Document/
+/Assets/Document.meta
