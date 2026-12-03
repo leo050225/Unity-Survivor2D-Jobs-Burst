@@ -74871,9 +74871,9 @@ MonoBehaviour:
   - Prefab: {fileID: 7289352951099075930, guid: 3a87af06884dfc843b7d9dcc24b95282, type: 3}
     PreloadCount: 300
   - Prefab: {fileID: 7579592723990174045, guid: b09219558a88c624ca9831b3cee018d9, type: 3}
-    PreloadCount: 300
+    PreloadCount: 200
   - Prefab: {fileID: 3398086152561935391, guid: d5389d35e08040e4faf46dc13462c30c, type: 3}
-    PreloadCount: 300
+    PreloadCount: 200
   - Prefab: {fileID: 5324165465905028627, guid: 6d341719c8c8f6a47b990696b86b55e8, type: 3}
     PreloadCount: 100
   - Prefab: {fileID: 2537140026411660226, guid: 7c8326582ef9cd248b6d7671633875c5, type: 3}
@@ -75691,6 +75691,10 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 4533119035552512489, guid: bfd5e7867981c334cae13110bbbadc93, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4533119035552512489, guid: bfd5e7867981c334cae13110bbbadc93, type: 3}
       propertyPath: mainCamera
       value: 
       objectReference: {fileID: 519420031}
@@ -75747,12 +75751,20 @@ PrefabInstance:
       value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 5695813707324193787, guid: bfd5e7867981c334cae13110bbbadc93, type: 3}
+      propertyPath: baseData.MoveSpeed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5695813707324193787, guid: bfd5e7867981c334cae13110bbbadc93, type: 3}
       propertyPath: baseData.InnvulnerabilityTime
       value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 5790510139656651797, guid: bfd5e7867981c334cae13110bbbadc93, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 5790510139656651797, guid: bfd5e7867981c334cae13110bbbadc93, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

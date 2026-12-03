@@ -3,7 +3,9 @@
 一款面向 **游戏客户端开发（Game Client Engineer）** 的 Unity 2D 动作生存技术演示项目。
 本项目专注于验证与呈现：**高并发实体吞吐量、面向数据设计（DOD）、高频战斗与低频业务的严格解耦，以及战斗主循环 0 GC Alloc** 的底层工程实践。
 
-> **Bilibili 主页**：[点击前往 B 站个人空间（含实机演示视频）](https://space.bilibili.com/286431438)
+> **B 站演示视频**：[点击前往 Bilibili 观看实机与技术演示视频（含架构解析与 Profiler 压测）](https://www.bilibili.com/video/BV1GrkkzeEkZ/?share_source=copy_web&vd_source=8ccc85a1db21bde470af8bc574a1ae52)
+
+>**Windows 试玩包下载**：[点击前往 Releases v1.0.0 下载可执行文件（解压即玩）](https://github.com/leo050225/Unity-Survivor2D-Jobs-Burst/releases/tag/v1.0.0)
 
 ---
 
@@ -16,7 +18,7 @@
 | **物理与更新开销** | **0 个 `Rigidbody2D` / 无独立 `Update()`** | 摒弃 PhysX 2D，改用空间哈希九宫格与纯数学半径平方比对 |
 | **海量实体承载** | **支持数千 Native 实体同场运算** | 视锥双边界迟滞（Hysteresis）外壳动态借还，视野外仅运行纯数据 |
 
-![Unity Profiler 性能实测截图](image-1.png)
+![Unity Profiler 性能实测截图](image-3.png)
 
 ---
 
@@ -86,15 +88,13 @@ Assets/Scripts/
 
 ## 美术资源与版权声明
 
-为遵守第三方美术素材与商用字体授权规范，本公开仓库已通过 `.gitignore` 排除 `Assets/ArtRes/`（Sprite 贴图素材）与 Windows 系统字体文件（`.ttc`），**仅公开完整代码、架构配置与项目骨架供技术审阅**。
+本项目所使用的 2D 美术素材来源于 **[itch.io](https://itch.io/)** 的第三方创作者资源。为遵守素材授权协议与商用字体版权规范，本公开仓库已通过 `.gitignore` 排除 `Assets/ArtRes/`（Sprite 贴图素材）与 Windows 系统字体文件（`.ttc`），**仅公开完整代码、架构配置与项目骨架供技术审阅**。
 
 * 若直接 Clone 本仓库并在 Unity 中打开，所有 C# 脚本均可正常编译，但场景与 Prefab 上的部分 Sprite 会显示为缺失状态。
-* 如需查看完整实机画面、Profiler 压测表现或亲自试玩，请访问顶部的 **Bilibili 主页** 观看演示视频，或在 **[Releases](../../releases)** 下载打包好的 Windows 可执行文件。
+* 如需查看完整实机画面、Profiler 压测表现或亲自试玩，请点击顶部的 **B 站演示视频** 观看，或前往 **[Releases v1.0.0](https://github.com/leo050225/Unity-Survivor2D-Jobs-Burst/releases/tag/v1.0.0)** 下载打包好的 Windows 可执行文件。
 
 ---
 
-## 开发环境与核心依赖
+## 开发环境
 
 * **Engine**：Unity 6.5（`6000.5.6f1`，Universal Render Pipeline 2D）
-* **Core Packages**：`Unity.Burst`、`Unity.Collections`、`Unity.Mathematics`、`Cinemachine`、`Input System`、`TextMeshPro`
-* **Architecture**：PureMVC（C# Standard）
